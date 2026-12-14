@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "apkUrl": "https://raw.githubusercontent.com/LXEEEEE/family-planner-releases/main/apks/FamilyPlanner-1.5.apk",
-  "notesEn": "The app can now update itself: new versions appear on the front page.",
-  "notesFi": "Sovellus osaa nyt päivittää itsensä: uudet versiot näkyvät etusivulla."
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apkUrl": "https://raw.githubusercontent.com/LXEEEEE/family-planner-releases/main/apks/FamilyPlanner-1.6.apk",
+  "notesEn": "Repeating items with a set time move to the top of today's list 30 minutes before their time.",
+  "notesFi": "Toistuvat kohteet, joilla on kellonaika, nousevat päivän listan kärkeen 30 minuuttia ennen aikaansa."
 }
