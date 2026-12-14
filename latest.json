@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "apkUrl": "https://raw.githubusercontent.com/LXEEEEE/family-planner-releases/main/apks/FamilyPlanner-1.7.apk",
-  "notesEn": "Undone tasks carry over to the next day. Notifications when someone else adds something for today or a new note.",
-  "notesFi": "Tekemättömät tehtävät siirtyvät seuraavalle päivälle. Ilmoitus, kun joku muu lisää jotain tälle päivälle tai uuden muistiinpanon."
+  "versionCode": 9,
+  "versionName": "1.8",
+  "apkUrl": "https://raw.githubusercontent.com/LXEEEEE/family-planner-releases/main/apks/FamilyPlanner-1.8.apk",
+  "notesEn": "Upcoming days show how far away they are, e.g. \"Thursday, 2 days\". Finnish day names fixed.",
+  "notesFi": "Tulevat päivät näyttävät etäisyyden, esim. \"Torstai, 2 päivää\". Suomenkieliset viikonpäivät korjattu."
 }
