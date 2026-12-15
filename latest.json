@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
-  "apkUrl": "https://raw.githubusercontent.com/LXEEEEE/family-planner-releases/main/apks/FamilyPlanner-1.9.apk",
-  "notesEn": "More reliable new-item notifications: instant while the app is running, plus a background check. Settings shows when it last ran and lets you allow background activity.",
-  "notesFi": "Luotettavammat ilmoitukset uusista kohteista: heti kun sovellus on käynnissä, lisäksi taustatarkistus. Asetuksista näet viimeisimmän tarkistuksen ja voit sallia taustatoiminnan."
+  "versionCode": 11,
+  "versionName": "1.10",
+  "apkUrl": "https://raw.githubusercontent.com/LXEEEEE/family-planner-releases/main/apks/FamilyPlanner-1.10.apk",
+  "notesEn": "Rearrange the menu in Settings. Long-press a shopping item to ask about it on WhatsApp. Notifications for new app versions. Meals show plain weekdays.",
+  "notesFi": "Valikon järjestyksen voi muuttaa asetuksista. Pitkä painallus ostoslistan tuotteeseen kysyy siitä WhatsAppissa. Ilmoitus uusista sovellusversioista. Aterioissa näkyvät pelkät viikonpäivät."
 }
