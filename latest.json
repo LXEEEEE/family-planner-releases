@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "1.10",
-  "apkUrl": "https://raw.githubusercontent.com/LXEEEEE/family-planner-releases/main/apks/FamilyPlanner-1.10.apk",
-  "notesEn": "Rearrange the menu in Settings. Long-press a shopping item to ask about it on WhatsApp. Notifications for new app versions. Meals show plain weekdays.",
-  "notesFi": "Valikon järjestyksen voi muuttaa asetuksista. Pitkä painallus ostoslistan tuotteeseen kysyy siitä WhatsAppissa. Ilmoitus uusista sovellusversioista. Aterioissa näkyvät pelkät viikonpäivät."
+  "versionCode": 12,
+  "versionName": "1.11",
+  "apkUrl": "https://raw.githubusercontent.com/LXEEEEE/family-planner-releases/main/apks/FamilyPlanner-1.11.apk",
+  "notesEn": "Swipe left and right to move between sections. React to notes with emojis; the note's author gets a notification.",
+  "notesFi": "Pyyhkäise vasemmalle ja oikealle siirtyäksesi osioiden välillä. Reagoi muistiinpanoihin emojeilla – muistiinpanon kirjoittaja saa ilmoituksen."
 }
