@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "1.11",
-  "apkUrl": "https://raw.githubusercontent.com/LXEEEEE/family-planner-releases/main/apks/FamilyPlanner-1.11.apk",
-  "notesEn": "Swipe left and right to move between sections. React to notes with emojis; the note's author gets a notification.",
-  "notesFi": "Pyyhkäise vasemmalle ja oikealle siirtyäksesi osioiden välillä. Reagoi muistiinpanoihin emojeilla – muistiinpanon kirjoittaja saa ilmoituksen."
+  "versionCode": 13,
+  "versionName": "1.12",
+  "apkUrl": "https://raw.githubusercontent.com/LXEEEEE/family-planner-releases/main/apks/FamilyPlanner-1.12.apk",
+  "notesEn": "Recent activity on the front page now also shows reactions to notes.",
+  "notesFi": "Etusivun Viimeaikaiset muutokset näyttää nyt myös reaktiot muistiinpanoihin."
 }
