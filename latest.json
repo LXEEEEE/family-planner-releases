@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
-  "apkUrl": "https://raw.githubusercontent.com/LXEEEEE/family-planner-releases/main/apks/FamilyPlanner-1.8.apk",
-  "notesEn": "Upcoming days show how far away they are, e.g. \"Thursday, 2 days\". Finnish day names fixed.",
-  "notesFi": "Tulevat päivät näyttävät etäisyyden, esim. \"Torstai, 2 päivää\". Suomenkieliset viikonpäivät korjattu."
+  "versionCode": 10,
+  "versionName": "1.9",
+  "apkUrl": "https://raw.githubusercontent.com/LXEEEEE/family-planner-releases/main/apks/FamilyPlanner-1.9.apk",
+  "notesEn": "More reliable new-item notifications: instant while the app is running, plus a background check. Settings shows when it last ran and lets you allow background activity.",
+  "notesFi": "Luotettavammat ilmoitukset uusista kohteista: heti kun sovellus on käynnissä, lisäksi taustatarkistus. Asetuksista näet viimeisimmän tarkistuksen ja voit sallia taustatoiminnan."
 }
