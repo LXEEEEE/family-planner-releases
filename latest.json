@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "1.12",
-  "apkUrl": "https://raw.githubusercontent.com/LXEEEEE/family-planner-releases/main/apks/FamilyPlanner-1.12.apk",
-  "notesEn": "Recent activity on the front page now also shows reactions to notes.",
-  "notesFi": "Etusivun Viimeaikaiset muutokset näyttää nyt myös reaktiot muistiinpanoihin."
+  "versionCode": 14,
+  "versionName": "1.13",
+  "apkUrl": "https://raw.githubusercontent.com/LXEEEEE/family-planner-releases/main/apks/FamilyPlanner-1.13.apk",
+  "notesEn": "The app now checks for updates every time you return to it, not only when it starts.",
+  "notesFi": "Sovellus tarkistaa nyt päivitykset aina, kun palaat siihen, eikä vain käynnistyessä."
 }
