@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "1.13",
-  "apkUrl": "https://raw.githubusercontent.com/LXEEEEE/family-planner-releases/main/apks/FamilyPlanner-1.13.apk",
-  "notesEn": "The app now checks for updates every time you return to it, not only when it starts.",
-  "notesFi": "Sovellus tarkistaa nyt päivitykset aina, kun palaat siihen, eikä vain käynnistyessä."
+  "versionCode": 15,
+  "versionName": "1.14",
+  "apkUrl": "https://raw.githubusercontent.com/LXEEEEE/family-planner-releases/main/apks/FamilyPlanner-1.14.apk",
+  "notesEn": "Notifications before anything with a set time (5 minutes by default; change it in Settings).",
+  "notesFi": "Ilmoitus ennen kaikkea, jolla on kellonaika (oletuksena 5 minuuttia; muutettavissa asetuksista)."
 }
