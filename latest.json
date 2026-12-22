@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "1.15",
-  "apkUrl": "https://raw.githubusercontent.com/LXEEEEE/family-planner-releases/main/apks/FamilyPlanner-1.15.apk",
-  "notesEn": "New: Recipes – 1,101 recipes from ruokaboksi.fi with search and filters, Plan my week, foods to avoid, a weekly planning reminder, and a shopping list that adds up amounts and groups them by store section.",
-  "notesFi": "Uutta: Reseptit – 1 101 reseptiä ruokaboksi.fi:stä hakuineen ja suodattimineen, Suunnittele viikko, vältettävät ruoat, viikoittainen suunnittelumuistutus ja ostoslista, joka laskee määrät yhteen ja ryhmittelee ne kaupan osastoittain."
+  "versionCode": 17,
+  "versionName": "1.16",
+  "apkUrl": "https://raw.githubusercontent.com/LXEEEEE/family-planner-releases/main/apks/FamilyPlanner-1.16.apk",
+  "notesEn": "Simpler week planner: each day has a recipe or is blocked out, and 🔍 searches for a replacement. Meals always shows Monday–Sunday and lets you add a recipe or your own meal. Shopping list covers this week, next week or both.",
+  "notesFi": "Yksinkertaisempi viikkosuunnittelu: jokaisella päivällä on resepti tai se on estetty, ja 🔍 hakee korvaavan reseptin. Ateriat näyttää aina maanantaista sunnuntaihin, ja voit lisätä reseptin tai oman aterian. Ostoslista kattaa tämän viikon, ensi viikon tai molemmat."
 }
