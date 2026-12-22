@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "1.18",
-  "apkUrl": "https://raw.githubusercontent.com/LXEEEEE/family-planner-releases/main/apks/FamilyPlanner-1.18.apk",
-  "notesEn": "S-kaupat search now shows only products that are sold at your store today, and the app warns when a matched product is no longer available.",
-  "notesFi": "S-kauppojen haku näyttää nyt vain tuotteet, joita kauppasi myy tänään, ja sovellus varoittaa, jos yhdistetty tuote ei ole enää saatavilla."
+  "versionCode": 20,
+  "versionName": "1.19",
+  "apkUrl": "https://raw.githubusercontent.com/LXEEEEE/family-planner-releases/main/apks/FamilyPlanner-1.19.apk",
+  "notesEn": "Faster ingredient matching with Skip and automatic next ingredient; the Send button is easier to reach.",
+  "notesFi": "Nopeampi ainesten yhdistäminen: Ohita-painike ja automaattinen siirtyminen seuraavaan; Lähetä-painike on helpompi painaa."
 }
