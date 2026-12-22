@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "1.14",
-  "apkUrl": "https://raw.githubusercontent.com/LXEEEEE/family-planner-releases/main/apks/FamilyPlanner-1.14.apk",
-  "notesEn": "Notifications before anything with a set time (5 minutes by default; change it in Settings).",
-  "notesFi": "Ilmoitus ennen kaikkea, jolla on kellonaika (oletuksena 5 minuuttia; muutettavissa asetuksista)."
+  "versionCode": 16,
+  "versionName": "1.15",
+  "apkUrl": "https://raw.githubusercontent.com/LXEEEEE/family-planner-releases/main/apks/FamilyPlanner-1.15.apk",
+  "notesEn": "New: Recipes – 1,101 recipes from ruokaboksi.fi with search and filters, Plan my week, foods to avoid, a weekly planning reminder, and a shopping list that adds up amounts and groups them by store section.",
+  "notesFi": "Uutta: Reseptit – 1 101 reseptiä ruokaboksi.fi:stä hakuineen ja suodattimineen, Suunnittele viikko, vältettävät ruoat, viikoittainen suunnittelumuistutus ja ostoslista, joka laskee määrät yhteen ja ryhmittelee ne kaupan osastoittain."
 }
