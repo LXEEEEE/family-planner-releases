@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "1.16",
-  "apkUrl": "https://raw.githubusercontent.com/LXEEEEE/family-planner-releases/main/apks/FamilyPlanner-1.16.apk",
-  "notesEn": "Simpler week planner: each day has a recipe or is blocked out, and 🔍 searches for a replacement. Meals always shows Monday–Sunday and lets you add a recipe or your own meal. Shopping list covers this week, next week or both.",
-  "notesFi": "Yksinkertaisempi viikkosuunnittelu: jokaisella päivällä on resepti tai se on estetty, ja 🔍 hakee korvaavan reseptin. Ateriat näyttää aina maanantaista sunnuntaihin, ja voit lisätä reseptin tai oman aterian. Ostoslista kattaa tämän viikon, ensi viikon tai molemmat."
+  "versionCode": 18,
+  "versionName": "1.17",
+  "apkUrl": "https://raw.githubusercontent.com/LXEEEEE/family-planner-releases/main/apks/FamilyPlanner-1.17.apk",
+  "notesEn": "S-kaupat: match ingredients to products (Recipes → Ingredients), see green/red on the shopping list, and send the list to your S-kaupat cart.",
+  "notesFi": "S-kaupat: yhdistä ainekset tuotteisiin (Reseptit → Ainekset), näe vihreä/punainen ostoslistalla ja lähetä lista S-kauppojen ostoskoriin."
 }
