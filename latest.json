@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "1.19",
-  "apkUrl": "https://raw.githubusercontent.com/LXEEEEE/family-planner-releases/main/apks/FamilyPlanner-1.19.apk",
-  "notesEn": "Faster ingredient matching with Skip and automatic next ingredient; the Send button is easier to reach.",
-  "notesFi": "Nopeampi ainesten yhdistäminen: Ohita-painike ja automaattinen siirtyminen seuraavaan; Lähetä-painike on helpompi painaa."
+  "versionCode": 21,
+  "versionName": "1.20",
+  "apkUrl": "https://raw.githubusercontent.com/LXEEEEE/family-planner-releases/main/apks/FamilyPlanner-1.20.apk",
+  "notesEn": "Meals: the + button now offers Suggest – your regulars, favourites you haven't had in a while, and kinds of food you haven't had lately. Meals are remembered as eaten when their day arrives. Plan my week removed.",
+  "notesFi": "Ateriat: +-painikkeessa on nyt Ehdota – vakiruoat, suosikit joita ei ole syöty vähään aikaan ja ruokatyypit joita ei ole syöty viime aikoina. Ateria merkitään syödyksi, kun sen päivä koittaa. Viikkosuunnittelu poistettu."
 }
