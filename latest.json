@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "1.21",
-  "apkUrl": "https://raw.githubusercontent.com/LXEEEEE/family-planner-releases/main/apks/FamilyPlanner-1.21.apk",
-  "notesEn": "Meals shows weekday names with dates.",
-  "notesFi": "Ateriat näyttää viikonpäivät päivämäärineen."
+  "versionCode": 23,
+  "versionName": "1.22",
+  "apkUrl": "https://raw.githubusercontent.com/LXEEEEE/family-planner-releases/main/apks/FamilyPlanner-1.22.apk",
+  "notesEn": "The front page shows today's meal, or the next planned one, and opens its recipe.",
+  "notesFi": "Etusivu näyttää päivän aterian tai seuraavan suunnitellun ja avaa sen reseptin."
 }
